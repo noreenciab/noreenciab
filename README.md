@@ -57,11 +57,4 @@ Final project for Dicoding's *Fundamental Data Analysis* course, using Capital B
 
 ---
 
-## 📈 GitHub Stats
-
-![Noreencia's GitHub stats](https://github-readme-stats.vercel.app/api?username=noreenciab&show_icons=true&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=noreenciab&layout=compact&hide_border=true)
-
----
-
 ⭐ *Feel free to explore my repositories. Feedback and collaboration are always welcome!*
